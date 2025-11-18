@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlumBlush</title>
+
+  <!-- Your gradient CSS will go here -->
+  <style>
+   .hero-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    353deg,
+    #e16af0e4 0%,   /* soft peach top */
+    #ffa8df 20%,  /* light pink */
+    #fb6cbf 100%  /* purple at bottom */
+  );
+  z-index: 0;
+}
+  </style>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+
+<!-- NAVBAR + HERO -->
+<header class="bg-[#e8a3d7]">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 md:px-16 py-6">
+    <div class="text-3xl md:text-4xl font-extrabold">PlumBlush</div>
+    <nav class="hidden md:flex gap-8 text-lg">
+      <a href="#" class="hover:opacity-80">Contact</a>
+      <a href="#" class="hover:opacity-80">Download</a>
+    </nav>
+    <!-- mobile menu placeholder -->
+    <div class="md:hidden">
+      <button class="px-3 py-2 rounded-md bg-black text-white">Menu</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero-section relative text-center py-20 md:py-28 px-6">
+  <div class="hero-gradient"></div>
+  <div class="relative z-10 max-w-4xl mx-auto">
+    <p class="text-lg text-black/80 mb-3">Clean beauty for every shade</p>
+
+    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6 text-black">
+      Beauty That Feels Like You
+    </h1>
+
+    <p class="hidden md:block text-black/80 max-w-2xl mx-auto mb-8">
+      Discover lightweight, skin-friendly formulas crafted to enhance your natural beauty.
+    </p>
+
+    <div class="flex items-center justify-center gap-4">
+      <a href="#" class="inline-block bg-black text-white px-6 py-3 rounded-xl shadow-md">
+        Shop Now
+      </a>
+      <a href="#" class="inline-block bg-white/40 backdrop-blur px-6 py-3 rounded-xl border border-white/20 text-black">
+        Explore Collection
+      </a>
+    </div>
+  </div>
+</section>
+<!-- BESTSELLERS (3 Product Cards) -->
+<section class="py-20 px-6 bg-gradient-to-r from-[#E69CDA] to-[#b05ec9]">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+
+    <!-- CARD 1 -->
+    <div>
+      <div class="w-full h-80 rounded-2xl overflow-hidden border border-black/40 shadow-sm">
+        <img src="images\Screenshot 2025-11-16 155319.png"
+             class="w-full h-full object-cover" />
+      </div>
+
+      <h3 class="mt-4 text-2xl font-semibold">SilkBlend Foundation</h3>
+      <p class="text-black/80 mt-1">
+        Smooth, hydrating coverage that blends seamlessly and lasts all day.
+      </p>
+    </div>
+
+    <!-- CARD 2 -->
+    <div>
+      <div class="w-full h-80 rounded-2xl overflow-hidden border border-black/40 shadow-sm">
+        <img src="images\Screenshot 2025-11-16 155456.png"
+             class="w-full h-full object-cover" />
+      </div>
+
+      <h3 class="mt-4 text-2xl font-semibold">LuxeTint Lip Collection</h3>
+      <p class="text-black/80 mt-1">
+        Soft matte tints available in universally flattering shades.
+      </p>
+    </div>
+
+    <!-- CARD 3 -->
+    <div>
+      <div class="w-full h-80 rounded-2xl overflow-hidden border border-black/40 shadow-sm">
+        <img src="images\Screenshot 2025-11-16 155626.png"
+             class="w-full h-full object-cover" />
+      </div>
+
+      <h3 class="mt-4 text-2xl font-semibold">RosyShine Essentials</h3>
+      <p class="text-black/80 mt-1">
+        Minimalist beauty tools for quick and effortless glam.
+      </p>
+    </div>
+
+  </div>
+</section>
+<!-- ABOUT US SECTION -->
+<section class="py-20 px-6 bg-gradient-to-r from-[#d784d6] to-[#b05ec9]">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+    <!-- TEXT SIDE -->
+    <div>
+      <h2 class="text-5xl font-extrabold mb-6">About Us</h2>
+
+      <p class="text-lg leading-relaxed mb-6 text-black/80">
+        At PlumBlush, we celebrate real beauty. Our products are crafted to 
+        empower every skin tone with clean, ethical and inclusive formulas. 
+        Beauty isn’t one-shade-fits-all — and neither are we.
+      </p>
+
+      <div class="flex gap-4">
+        <button class="bg-black text-white px-6 py-3 rounded-xl">
+          Instagram
+        </button>
+
+        <button class="bg-white/40 backdrop-blur px-6 py-3 rounded-xl border border-black/20">
+          Twitter
+        </button>
+      </div>
+    </div>
+
+    <!-- IMAGE FRAME -->
+    <div class="rounded-2xl overflow-hidden shadow-xl">
+      <!-- browser-like header -->
+      <div class="bg-black h-10 flex items-center px-3 gap-2">
+        <span class="w-3 h-3 bg-red-400 rounded-full"></span>
+        <span class="w-3 h-3 bg-yellow-400  rounded-full"></span>
+        <span class="w-3 h-3 bg-green-400 rounded-full"></span>
+      </div>
+
+      <img 
+        src="images\Screenshot 2025-11-16 161454.png" 
+        class="w-full h-[350px] md:h-[450px] object-cover rounded-b-2xl" 
+      />
+    </div>
+
+  </div>
+</section>
+<!-- WHY CHOOSE PLUMBLUSH SECTION -->
+<section class="px-6 py-16 bg-gradient-to-b from-white via-pink-50/40 to-purple-50/40">
+  <div class="max-w-6xl mx-auto text-center">
+
+    <h2 class="text-4xl font-extrabold text-gray-800 mb-6 tracking-wide">
+      Why Choose <span class="bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">PlumBlush?</span>
+    </h2>
+
+    <p class="text-gray-600 max-w-2xl mx-auto mb-12 text-lg">
+      We believe in beauty that feels good. Here’s what makes PlumBlush stand out from the rest.
+    </p>
+
+    <!-- Features Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-10">
+
+      <!-- Card 1 -->
+      <div class="p-8 rounded-2xl shadow-md bg-white/70 backdrop-blur-sm border border-pink-200 hover:shadow-xl transition">
+        <h3 class="text-2xl font-bold mb-4 text-gray-800">Cruelty-Free & Vegan</h3>
+        <p class="text-gray-600">We never test on animals. Every product is 100% vegan and ethically sourced.</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="p-8 rounded-2xl shadow-md bg-white/70 backdrop-blur-sm border border-pink-200 hover:shadow-xl transition">
+        <h3 class="text-2xl font-bold mb-4 text-gray-800">Dermatologist Tested</h3>
+        <p class="text-gray-600">Safe on all skin types with premium, science-backed formulations.</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="p-8 rounded-2xl shadow-md bg-white/70 backdrop-blur-sm border border-pink-200 hover:shadow-xl transition">
+        <h3 class="text-2xl font-bold mb-4 text-gray-800">Long-Lasting Formulas</h3>
+        <p class="text-gray-600">Experience rich textures, smooth application, and all-day wear.</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="p-8 rounded-2xl shadow-md bg-white/70 backdrop-blur-sm border border-pink-200 hover:shadow-xl transition">
+        <h3 class="text-2xl font-bold mb-4 text-gray-800">Premium Ingredients</h3>
+        <p class="text-gray-600">Packed with nourishing botanicals, vitamins, and skin-loving elements.</p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="p-8 rounded-2xl shadow-md bg-white/70 backdrop-blur-sm border border-pink-200 hover:shadow-xl transition">
+        <h3 class="text-2xl font-bold mb-4 text-gray-800">Affordable Luxury</h3>
+        <p class="text-gray-600">High-quality makeup that doesn’t break the bank — beauty for everyone.</p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="p-8 rounded-2xl shadow-md bg-white/70 backdrop-blur-sm border border-pink-200 hover:shadow-xl transition">
+        <h3 class="text-2xl font-bold mb-4 text-gray-800">Loved by Thousands</h3>
+        <p class="text-gray-600">A fast-growing community that trusts PlumBlush for their everyday glam.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- BESTSELLERS CIRCLE CAROUSEL -->
+<section class="py-20 px-6 bg-gradient-to-b from-pink-50 to-white">
+    <h2 class="text-3xl font-bold text-center mb-3 text-gray-900">
+        PlumBlush Bestsellers
+    </h2>
+
+    <p class="text-center text-gray-600 mb-10 text-sm">
+        Our most-loved picks, curated just for you.
+    </p>
+
+    <!-- Carousel Wrapper -->
+    <div class="overflow-hidden relative">
+        <div class="flex gap-10 animate-circle-scroll">
+
+            <!-- Item 1 -->
+            <div class="flex flex-col items-center min-w-[170px]">
+                <img src="images\Screenshot 2025-11-16 181636.png" class="w-36 h-36 object-cover rounded-full shadow-md border border-pink-200" />
+                <p class="mt-3 text-gray-800 font-semibold text-center text-sm">Lip & Cheek Tint</p>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="flex flex-col items-center min-w-[170px]">
+                <img src="images\Screenshot 2025-11-18 173157.png" class="w-36 h-36 object-cover rounded-full shadow-md border border-pink-200" />
+                <p class="mt-3 text-gray-800 font-semibold text-center text-sm">Cherry Blush</p>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="flex flex-col items-center min-w-[170px]">
+                <img src="images\Screenshot 2025-11-18 172645.png" class="w-36 h-36 object-cover rounded-full shadow-md border border-pink-200" />
+                <p class="mt-3 text-gray-800 font-semibold text-center text-sm">Sheglam Colour Corrector</p>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="flex flex-col items-center min-w-[170px]">
+                <img src="images\Screenshot 2025-11-16 181726.png" class="w-36 h-36 object-cover rounded-full shadow-md border border-pink-200" />
+                <p class="mt-3 text-gray-800 font-semibold text-center text-sm">SilkBlend NailPolish</p>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="flex flex-col items-center min-w-[170px]">
+                <img src="images\Screenshot 2025-11-16 181647.png" class="w-36 h-36 object-cover rounded-full shadow-md border border-pink-200" />
+                <p class="mt-3 text-gray-800 font-semibold text-center text-sm">Glow Serum</p>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="flex flex-col items-center min-w-[170px]">
+                <img src="images\Screenshot 2025-11-18 172704.png" class="w-36 h-36 object-cover rounded-full shadow-md border border-pink-200" />
+                <p class="mt-3 text-gray-800 font-semibold text-center text-sm">Beauty Blenders</p>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="flex flex-col items-center min-w-[170px]">
+                <img src="images\Screenshot 2025-11-18 173157.png" class="w-36 h-36 object-cover rounded-full shadow-md border border-pink-200" />
+                <p class="mt-3 text-gray-800 font-semibold text-center text-sm">Cherry Blush</p>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="flex flex-col items-center min-w-[170px]">
+                <img src="images\Screenshot 2025-11-16 181738.png" class="w-36 h-36 object-cover rounded-full shadow-md border border-pink-200" />
+                <p class="mt-3 text-gray-800 font-semibold text-center text-sm">Blush Creme</p>
+            </div>
+
+            <!-- Duplicate for infinite loop -->
+            <div class="flex flex-col items-center min-w-[170px]">
+                <img src="images\Screenshot 2025-11-16 181636.png" class="w-36 h-36 object-cover rounded-full shadow-md border border-pink-200" />
+                <p class="mt-3 text-gray-800 font-semibold text-center text-sm">Lip & Cheek Tint</p>
+            </div>
+
+            <div class="flex flex-col items-center min-w-[170px]">
+                <img src="images\Screenshot 2025-11-16 181726.png" class="w-36 h-36 object-cover rounded-full shadow-md border border-pink-200" />
+                <p class="mt-3 text-gray-800 font-semibold text-center text-sm">SilkBlend NailPolish</p>
+            </div>
+            <div class="flex flex-col items-center min-w-[170px]">
+                <img src="images\Screenshot 2025-11-18 172704.png" class="w-36 h-36 object-cover rounded-full shadow-md border border-pink-200" />
+                <p class="mt-3 text-gray-800 font-semibold text-center text-sm">Beauty Blenders</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Animation -->
+<style>
+@keyframes circleScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+.animate-circle-scroll {
+    animation: circleScroll 20s linear infinite;
+}
+</style>
+<!-- FOOTER -->
+<footer class="bg-gradient-to-br from-[#f4b2dd] via-[#d989d5] to-[#b367c9] py-16 px-10 text-white">
+
+  <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12">
+
+    <!-- COLUMN 1: BRAND -->
+    <div>
+      <h2 class="text-3xl font-extrabold mb-3">PlumBlush</h2>
+      <p class="text-sm leading-relaxed max-w-xs">
+        Discover beauty that feels good. Clean, vegan and made for every shade.
+      </p>
+
+      <!-- Social Icons -->
+      <div class="flex gap-4 mt-6 text-2xl">
+        <a href="#" class="hover:opacity-80"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="hover:opacity-80"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" class="hover:opacity-80"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- COLUMN 2: SHOP -->
+    <div>
+      <h3 class="text-lg font-semibold mb-4">Shop</h3>
+      <ul class="space-y-3 text-sm">
+        <li class="hover:opacity-80 cursor-pointer">Face</li>
+        <li class="hover:opacity-80 cursor-pointer">Lips</li>
+        <li class="hover:opacity-80 cursor-pointer">Eyes</li>
+        <li class="hover:opacity-80 cursor-pointer">Tools</li>
+      </ul>
+    </div>
+
+    <!-- COLUMN 3: COMPANY -->
+    <div>
+      <h3 class="text-lg font-semibold mb-4">Company</h3>
+      <ul class="space-y-3 text-sm">
+        <li class="hover:opacity-80 cursor-pointer">About Us</li>
+        <li class="hover:opacity-80 cursor-pointer">Our Story</li>
+        <li class="hover:opacity-80 cursor-pointer">Careers</li>
+        <li class="hover:opacity-80 cursor-pointer">Press</li>
+      </ul>
+    </div>
+
+    <!-- COLUMN 4: SUPPORT -->
+    <div>
+      <h3 class="text-lg font-semibold mb-4">Support</h3>
+      <ul class="space-y-3 text-sm">
+        <li class="hover:opacity-80 cursor-pointer">Contact</li>
+        <li class="hover:opacity-80 cursor-pointer">Help Center</li>
+        <li class="hover:opacity-80 cursor-pointer">Shipping & Returns</li>
+        <li class="hover:opacity-80 cursor-pointer">Terms & Privacy</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bottom Line -->
+  <p class="text-center text-sm mt-12 opacity-90">
+    © 2025 PlumBlush — Made with love 💗
+  </p>
+
+</footer>
+
+<!-- ICONS LIBRARY -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+</body>
+</html>
